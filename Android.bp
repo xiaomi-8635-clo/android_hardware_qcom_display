@@ -9,6 +9,7 @@ soong_config_module_type {
         "gralloc4",
         "legacy_pphwresourceinfo",
         "udfps",
+        "legacy_cwb_config",
         "default",
         "var3",
         "llvmcov",
@@ -161,6 +162,9 @@ qtidisplay_cc_defaults {
         },
         udfps: {
             cflags: ["-DUDFPS_ZPOS"],
+        },
+        legacy_cwb_config: {
+            cflags: ["-DSDM_LEGACY_CWB_CONFIG"],
         },
         var3 : {
             enabled: false,
