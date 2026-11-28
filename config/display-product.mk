@@ -68,7 +68,7 @@ PRODUCT_COPY_FILES += $(DISPLAY_HAL_DIR)/config/display_id_sample.xml:$(TARGET_C
 PRODUCT_COPY_FILES += $(DISPLAY_HAL_DIR)/config/display_id_sample.xml:$(TARGET_COPY_OUT_VENDOR)/etc/displayconfig/display_id_4630947039571902850.xml
 
 #SDR Dimming config file for sy103, display id is 4630946268659918978
-PRODUCT_COPY_FILES += hardware/qcom/display/config/display_id_sample.xml:$(TARGET_COPY_OUT_VENDOR)/etc/displayconfig/display_id_4630946268659918978.xml
+PRODUCT_COPY_FILES += $(DISPLAY_HAL_DIR)/config/display_id_sample.xml:$(TARGET_COPY_OUT_VENDOR)/etc/displayconfig/display_id_4630946268659918978.xml
 
 #Perf hint threshold xml file
 PRODUCT_COPY_FILES += $(DISPLAY_HAL_DIR)/config/perf_hint_threshold.xml:$(TARGET_COPY_OUT_VENDOR)/etc/display/perf_hint_threshold.xml
